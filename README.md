@@ -31,6 +31,7 @@ Ao terminar, você recebe:
 - Escolha no início: **só verificar** ou **verificar e reparar**;
 - Aviso sonoro ao concluir e tempo de cada etapa;
 - **Atualizações automáticas**: quando sai uma versão nova, o programa avisa, você aceita, e ele baixa e instala sozinho.
+-  **Desligar o computador ao terminar** (opção nova, desmarcada por padrão): ao fim completo da verificação, desliga o computador após 60 segundos, com botão **NÃO DESLIGAR** para cancelar.
 
 ## ⬇️ Como instalar
 
