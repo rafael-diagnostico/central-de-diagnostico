@@ -53,7 +53,9 @@ A Central de Diagnóstico **não coleta nem envia nenhum dado seu**. Todas as ve
 
 ## 🔄 Atualizações
 
-Quando sai uma versão nova, o próprio programa avisa e mostra onde baixar. Por segurança, a instalação é manual por enquanto: enquanto o programa não tem assinatura digital, ele não instala nada sozinho — você baixa a versão nova aqui desta página e instala por cima. A verificação de atualizações continua automática; a instalação automática volta quando houver assinatura digital.
+Quando sai uma versão nova, o próprio programa avisa e — somente se você aceitar — baixa e instala a atualização sozinho. Antes de instalar, ele confere a assinatura digital do projeto e o código SHA-256 da versão nova: atualização adulterada, antiga ou repetida é recusada automaticamente. Antes de atualizar, a versão atual é guardada; se algo der errado na instalação, o programa volta para ela sozinho.
+
+Observação: a assinatura usada nas atualizações é a do próprio projeto. Ela não é o certificado Authenticode do Windows, por isso o SmartScreen pode mostrar "editor desconhecido" ao instalar manualmente — confira sempre o SHA-256 publicado junto da versão.
 
 ---
 
