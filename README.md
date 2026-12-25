@@ -53,7 +53,7 @@ A Central de Diagnóstico **não coleta nem envia nenhum dado seu**. Todas as ve
 
 ## 🔄 Atualizações
 
-As versões oficiais são publicadas na página de [Releases](../../releases), cada uma acompanhada do seu código de verificação (SHA-256). O programa só instala uma atualização depois de conferir esse código — segurança em primeiro lugar.
+Quando sai uma versão nova, o próprio programa avisa e mostra onde baixar. Por segurança, a instalação é manual por enquanto: enquanto o programa não tem assinatura digital, ele não instala nada sozinho — você baixa a versão nova aqui desta página e instala por cima. A verificação de atualizações continua automática; a instalação automática volta quando houver assinatura digital.
 
 ---
 
