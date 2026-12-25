@@ -1,2 +1,59 @@
-# central-de-diagnostico
-Central de Diagnóstico do Windows — versões oficiais e atualizações
+# 🛡️ Central de Diagnóstico do Windows
+
+**Verifique a saúde do seu Windows com um clique — e entenda o resultado em linguagem simples.**
+
+A Central de Diagnóstico roda as verificações oficiais de manutenção do próprio Windows e traduz tudo para você: nada de códigos e telas complicadas. No final, ela diz com todas as letras se está tudo bem, se algo foi corrigido ou se o computador precisa de atenção.
+
+---
+
+## ✅ O que ela verifica
+
+1. **Saúde da imagem do Windows** — procura danos nos arquivos internos do sistema (DISM).
+2. **Reparo da imagem do sistema** — quando encontra dano, ela corrige usando os arquivos oficiais (DISM RestoreHealth).
+3. **Arquivos de sistema protegidos** — confere um por um se algum arquivo importante foi alterado ou corrompido (SFC).
+4. **Erros no disco** — examina o disco em busca de erros no sistema de arquivos (CHKDSK).
+5. **Saúde física dos discos** — mostra cada disco/SSD do computador e se a saúde dele está boa.
+
+## 🏁 O resultado, sem mistério
+
+Ao terminar, você recebe:
+
+- Um **veredito na tela**: 🟢 **"Seu Windows está saudável"** · 🟡 **"Problemas encontrados e corrigidos"** · 🔴 **"Precisa de atenção"**
+- Um **resumo simples** (resumo-simples.txt), em linguagem do dia a dia;
+- O **relatório técnico completo**, para quem quiser os detalhes;
+- Aviso se for preciso **reiniciar o computador** para concluir um reparo.
+
+## ⭐ Recursos
+
+- **Ícone próprio** e tela amigável, com a porcentagem do progresso;
+- Semáforo por etapa: você vê o que está rodando e o que já passou;
+- Escolha no início: **só verificar** ou **verificar e reparar**;
+- Aviso sonoro ao concluir e tempo de cada etapa;
+- **Atualizações automáticas**: quando sai uma versão nova, o programa avisa, você aceita, e ele baixa e instala sozinho.
+
+## ⬇️ Como instalar
+
+1. Vá à página de [**Releases**](../../releases) deste repositório;
+2. Baixe o instalador da versão mais recente (arquivo `.exe`);
+3. Abra o instalador e siga os passos — ele pede permissão de administrador, porque as verificações do Windows exigem isso;
+4. Depois de instalado, abra a **Central de Diagnóstico** pelo ícone na área de trabalho.
+
+> **Nota:** como o programa ainda não tem assinatura digital, o Windows pode mostrar um aviso azul do SmartScreen na primeira abertura. Clique em **"Mais informações"** → **"Executar assim mesmo"**.
+
+## 💻 Requisitos
+
+- Windows 10 ou Windows 11;
+- Conta com permissão de administrador (o próprio programa solicita a elevação);
+- Conexão com a internet apenas para baixar atualizações e para a etapa de reparo da imagem do sistema.
+
+## 🔒 Privacidade
+
+A Central de Diagnóstico **não coleta nem envia nenhum dado seu**. Todas as verificações rodam no seu próprio computador, usando apenas as ferramentas oficiais do Windows. A única conexão que o programa faz é conferir se existe uma versão nova aqui neste repositório.
+
+## 🔄 Atualizações
+
+As versões oficiais são publicadas na página de [Releases](../../releases), cada uma acompanhada do seu código de verificação (SHA-256). O programa só instala uma atualização depois de conferir esse código — segurança em primeiro lugar.
+
+---
+
+*Ferramenta gratuita de manutenção, feita para qualquer pessoa conseguir cuidar do próprio Windows sem precisar ser técnico.*
