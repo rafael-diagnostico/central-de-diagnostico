@@ -19,6 +19,7 @@ A Central de Diagnóstico roda as verificações oficiais de manutenção do pr�
 Ao terminar, você recebe:
 
 - Um **veredito na tela**: 🟢 **"Seu Windows está saudável"** · 🟡 **"Problemas encontrados e corrigidos"** · 🔴 **"Precisa de atenção"**
+- • **Não foi possível confirmar tudo** — quando alguma verificação não consegue concluir; nesse caso, o programa não afirma que está tudo bem.
 - Um **resumo simples** (resumo-simples.txt), em linguagem do dia a dia;
 - O **relatório técnico completo**, para quem quiser os detalhes;
 - Aviso se for preciso **reiniciar o computador** para concluir um reparo.
@@ -48,7 +49,7 @@ Ao terminar, você recebe:
 
 ## 🔒 Privacidade
 
-A Central de Diagnóstico **não coleta nem envia nenhum dado seu**. Todas as verificações rodam no seu próprio computador, usando apenas as ferramentas oficiais do Windows. A única conexão que o programa faz é conferir se existe uma versão nova aqui neste repositório.
+A Central de Diagnóstico **não coleta nem envia nenhum dado seu**. Todas as verificações rodam no seu próprio computador, usando apenas as ferramentas oficiais do Windows. O programa faz duas comunicações possíveis: confere neste repositório do GitHub se existe uma versão nova e, durante um reparo, o próprio Windows pode contatar os servidores da Microsoft (Windows Update) para buscar arquivos de reparo. Fora isso, ele não envia seus dados para ninguém.
 
 ## 🔄 Atualizações
 
